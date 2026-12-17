@@ -1,5 +1,5 @@
 
-> medplum-health-gorilla-demo@5.2.21 build
+> medplum-health-gorilla-demo@5.3.0 build
 > tsc -b && vite build
 
 [36mvite v8.4.2 [32mbuilding client environment for production...[36m[39m
@@ -9,11 +9,11 @@ rendering chunks...
 computing gzip size...
 dist/index.html                   0.45 kB │ gzip:   0.29 kB
 dist/assets/index-0FcCAGyA.css  251.42 kB │ gzip:  36.72 kB
-dist/assets/index-Cb__Jo7E.js   946.22 kB │ gzip: 282.49 kB
+dist/assets/index-B4XmOfaO.js   946.65 kB │ gzip: 282.59 kB
 
 [33m[plugin builtin:vite-reporter] 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
-[32m✓ built in 4.58s[39m
+[32m✓ built in 3.21s[39m
